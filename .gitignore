@@ -1,0 +1,24 @@
+# Assembly compilation artifacts
+*.o
+*.obj
+*.out
+
+# Executable files
+apuLMS
+*.exe
+*.elf
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*.backup
